@@ -1,0 +1,110 @@
+User_ID,Weight,Condition,Food_items,Preference
+U1,48,diabetes,Onions,Like
+U2,52,diabetes,Apple,Like
+U3,55,diabetes,Oats,Like
+U4,60,diabetes,Brown Rice,Like
+U5,50,diabetes,Spinach,Like
+U6,58,diabetes,Milk,Dislike
+U7,62,diabetes,Almonds,Like
+U8,47,diabetes,Carrot,Like
+U9,53,diabetes,Cucumber,Like
+U10,65,diabetes,White Rice,Dislike
+
+U11,45,high_bp,Banana,Like
+U12,55,high_bp,Oats,Like
+U13,60,high_bp,Spinach,Like
+U14,70,high_bp,Pickles,Dislike
+U15,68,high_bp,Tomato,Like
+U16,62,high_bp,Potato,Dislike
+U17,58,high_bp,Apple,Like
+U18,52,high_bp,Carrot,Like
+U19,49,high_bp,Beetroot,Like
+U20,66,high_bp,Chips,Dislike
+
+U21,44,low_bp,Dates,Like
+U22,50,low_bp,Banana,Like
+U23,55,low_bp,Milk,Like
+U24,60,low_bp,Eggs,Like
+U25,65,low_bp,Spinach,Like
+U26,48,low_bp,Coffee,Dislike
+U27,52,low_bp,Nuts,Like
+U28,57,low_bp,Chicken,Like
+U29,62,low_bp,Rice,Like
+U30,59,low_bp,Soft Drinks,Dislike
+
+U31,70,cholesterol,Oats,Like
+U32,68,cholesterol,Almonds,Like
+U33,72,cholesterol,Walnuts,Like
+U34,75,cholesterol,Butter,Dislike
+U35,80,cholesterol,Fried Rice,Dislike
+U36,65,cholesterol,Apple,Like
+U37,60,cholesterol,Carrot,Like
+U38,78,cholesterol,Cheese,Dislike
+U39,67,cholesterol,Spinach,Like
+U40,73,cholesterol,Yogurt,Like
+
+U41,50,diabetes,Beans,Like
+U42,55,diabetes,Lentils,Like
+U43,60,diabetes,Sugar,Dislike
+U44,62,diabetes,Ragi,Like
+U45,58,diabetes,Chapati,Like
+U46,65,diabetes,Ice Cream,Dislike
+U47,53,diabetes,Tomato,Like
+U48,47,diabetes,Broccoli,Like
+U49,52,diabetes,Corn,Dislike
+U50,59,diabetes,Paneer,Like
+
+U51,46,high_bp,Watermelon,Like
+U52,54,high_bp,Cucumber,Like
+U53,60,high_bp,Soup,Like
+U54,66,high_bp,Noodles,Dislike
+U55,70,high_bp,Brown Rice,Like
+U56,63,high_bp,Apple,Like
+U57,58,high_bp,Salt,Dislike
+U58,52,high_bp,Beans,Like
+U59,49,high_bp,Orange,Like
+U60,67,high_bp,Fast Food,Dislike
+
+U61,48,low_bp,Ghee,Like
+U62,52,low_bp,Butter,Like
+U63,55,low_bp,Egg Curry,Like
+U64,60,low_bp,Chicken Curry,Like
+U65,65,low_bp,Soft Drinks,Dislike
+U66,58,low_bp,Dates,Like
+U67,50,low_bp,Nuts,Like
+U68,62,low_bp,Fish,Like
+U69,57,low_bp,Spinach,Like
+U70,59,low_bp,Alcohol,Dislike
+
+U71,72,cholesterol,Garlic,Like
+U72,75,cholesterol,Oats,Like
+U73,78,cholesterol,Avocado,Like
+U74,80,cholesterol,Red Meat,Dislike
+U75,68,cholesterol,Apple,Like
+U76,65,cholesterol,Beans,Like
+U77,70,cholesterol,Cheese,Dislike
+U78,73,cholesterol,Yogurt,Like
+U79,67,cholesterol,Spinach,Like
+U80,74,cholesterol,Fried Snacks,Dislike
+
+U81,50,healthy,Apple,Like
+U82,55,healthy,Banana,Like
+U83,60,healthy,Oats,Like
+U84,65,healthy,Vegetable Salad,Like
+U85,70,healthy,Soft Drinks,Dislike
+U86,58,healthy,Milk,Like
+U87,62,healthy,Eggs,Like
+U88,52,healthy,Nuts,Like
+U89,48,healthy,Fast Food,Dislike
+U90,59,healthy,Fruits Bowl,Like
+
+U91,53,healthy,Green Tea,Like
+U92,57,healthy,Brown Bread,Like
+U93,60,healthy,Butter,Dislike
+U94,65,healthy,Yogurt,Like
+U95,70,healthy,Fried Food,Dislike
+U96,58,healthy,Carrot,Like
+U97,62,healthy,Cucumber,Like
+U98,50,healthy,Chips,Dislike
+U99,55,healthy,Beans,Like
+U100,60,healthy,Salad,Like
